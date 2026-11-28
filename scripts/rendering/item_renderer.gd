@@ -59,5 +59,5 @@ func _process(_delta: float) -> void:
 				factory_manager.belt_network.Direction.LEFT:
 					offset.x -= item_pos 
 					
-			var trans = Transform2D(0, Vector2(belt_pos.x * 64 + offset.x * 64.0, belt_pos.y * 64 + offset.y * 64.0))
+			var trans = Transform2D(0, Vector2(belt_pos.x * TILE_SIZE + offset.x * TILE_SIZE, belt_pos.y * TILE_SIZE + offset.y * TILE_SIZE))
 			rs.canvas_item_set_transform(sprite_instance, trans)
